@@ -1,6 +1,6 @@
 ## Hello everyone! 👋 I'm Dhananji Wanigawitharana (@dhanu3107)
 
-🎓 **4th Semester International Information Systems Student** at **Technische Hochschule Augsburg**, Germany  
+🎓 **5th Semester International Information Systems Student** at **Technische Hochschule Augsburg**, Germany  
 📊 Interested in **Data Analytics, Backend APIs & Full-Stack Web Development**  
 🚀 Currently exploring **Python, data-driven problem solving, REST APIs**, and building practical portfolio projects  
 💼 Actively looking for a **Working Student / Internship** opportunity in Germany
